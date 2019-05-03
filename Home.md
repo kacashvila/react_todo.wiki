@@ -1,4 +1,4 @@
-Hello, sir
+Hello, sir.
 can we talk via skype?
 because of I don't want to receive the money via freelancer.
 could you pay me via Paypal?
